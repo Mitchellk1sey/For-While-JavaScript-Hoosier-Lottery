@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For/while Hooiser lottery assignment</title>
+</head>
+<body>
+
+    <h2>For loop Numbers: </h2>
+    <h3 id = "forNumbers"></h3>
+
+    <h2>While loop Numbers: </h2>
+    <h3 id = "whileNumbers"></h3>
+
+
+    <script>
+        let numbers = ""; 
+
+        for (let i = 0; i < 6; i++) {
+            let randomNumber = Math.floor(Math.random() * 49) + 1; 
+            numbers += randomNumber + " ";
+        }
+        document.getElementById("forNumbers").textContent = numbers; 
+
+        let numbers2 = " "; 
+        
+        let count = 0; 
+        while (count < 6) {
+            let randomNumber2 = Math.floor(Math.random() * 49) + 1;
+            numbers2 += randomNumber2 + " ";
+            count++;
+        }
+        document.getElementById("whileNumbers").textContent = numbers2;
+
+        console.log("For loop Numbers: " + numbers);
+        console.log("While Loop Numbers: " + numbers2);
+    </script>
+</body>
+</html>
